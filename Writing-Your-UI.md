@@ -48,8 +48,6 @@ textElement = panel.addText("MyPanel");
 
 Starting to see a pattern yet?
 
-```
-
 ---
 
 When you finish messing around with the functions and designing. Load up your menu at the end by adding.
