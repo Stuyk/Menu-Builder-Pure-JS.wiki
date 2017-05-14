@@ -56,7 +56,7 @@ After that, setup your tsconfig.json file in your project.
 
 ### Whenever you save your typeScript file it automatically compiles and ports it to javascript. So add all typescript files names as javascript files in your meta.
 
-### So if you want to use Menu Builder, you probably need to compile it and add it to your meta. ;)
+##### So if you want to use Menu Builder, you probably need to compile it and add it to your meta. ;)
 
 ```
   <script src="clientside/resources/menu_builder.js" type="client" lang="javascript" />
