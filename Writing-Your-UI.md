@@ -40,7 +40,7 @@ panel = menu.createPanel(0, 1, 1, 5, 5);
 
 Modifying your panel. It's really easy just type `panel.` this will bring up a ton of options in Visual Studio.
 
-![](http://i.imgur.com/js0Yri9.gifv)
+![](http://i.imgur.com/kwyTmDj.gif)
 
 ```
 panel.MainBackgroundColor(0, 0, 0, 175);
